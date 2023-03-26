@@ -4,7 +4,7 @@
 
 Name | Arabic | Area(km2) | Population(February 2023) | Density(February 2023) | Capital
 -- | -- | -- | -- | -- | --
-Alexandria | محافظة الإسكندرية (al-ʔiskandariyy) | 2,300 | 5,342,000 | 2,304.2 | Alexandria
+Alexandria | محافظة الإسكندرية (al-ʔiskandariyya) | 2,300 | 5,342,000 | 2,304.2 | Alexandria
 Aswan | | 62,726 | 1,573,000 | 24.4  | Aswan
 Asyut | | 25,926 | 4,624,000 | 176.9  | Asyut
 Beheira | | 9,826 | 6,440,000 | 651.8 | Damanhur
