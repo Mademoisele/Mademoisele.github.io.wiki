@@ -4,11 +4,11 @@
 
 Name | Arabic | Area(km2) | Population(February 2023) | Density(February 2023) | Capital
 -- | -- | -- | -- | -- | --
-Alexandria | محافظة الإسكندرية (al-ʔiskandariyya) | 2,300 | 5,342,000 | 2,304.2 | Alexandria
-Aswan | | 62,726 | 1,573,000 | 24.4  | Aswan
-Asyut | | 25,926 | 4,624,000 | 176.9  | Asyut
-Beheira | | 9,826 | 6,440,000 | 651.8 | Damanhur
-Beni Suef | | 10,954 | 3,317,000 | 300.2 | Beni Suef
+Alexandria | محافظة الإسكندرية (al-ʔiskandariyya, al-skndrya) | 2,300 | 5,342,000 | 2,304.2 | Alexandria
+Aswan |محافظة أسوان (aswān) | 62,726 | 1,573,000 |  24.4  | Aswan
+Asyut |محافظة أسيوط (asyūṭ) | 25,926 | 4,624,000 | 176.9  | Asyut
+Beheira | محافظة البحيرة (el-beḥēra) | 9,826 | 6,440,000 | 651.8 | Damanhur
+Beni Suef | محافظة بني سويف‎ (banī suwīf) | 10,954 | 3,317,000 | 300.2 | Beni Suef
 Cairo | | 3,085 | 9,862,000 | 3,177.31 | Cairo
 Dakahlia | | 3,538 | 6,711,000 | 1,887.9 | Mansoura
 Damietta | | 910 | 1,601,000 | 1,691.3 | Damietta
