@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment-->
 
-Name | Arabic | Area(km2) | Population(February 2023) | Density(February 2023) | Capital
+Name | Arabic | Area(km<sup>2</sup>) | Population(February 2023) | Density(February 2023) | Capital
 -- | -- | -- | -- | -- | --
 Alexandria | الإسكندرية (al-ʔskndrya) | 2,300 | 5,342,000 | 2,304.2 | Alexandria
 Aswan |أسوان (aswān) | 62,726 | 1,573,000 |  24.4  | Aswan
