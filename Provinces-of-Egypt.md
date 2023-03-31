@@ -7,7 +7,7 @@ Name | Arabic | Area(km2) | Population(February 2023) | Density(February 2023) |
 Alexandria | الإسكندرية (al-ʔskndrya) | 2,300 | 5,342,000 | 2,304.2 | Alexandria
 Aswan |أسوان (aswān) | 62,726 | 1,573,000 |  24.4  | Aswan
 Asyut |أسيوط (asyūṭ) | 25,926 | 4,624,000 | 176.9  | Asyut
-Beheira | البحيرة (bḥēra) | 9,826 | 6,440,000 | 651.8 | Damanhur
+Beheira | البحيرة (bḥīra) | 9,826 | 6,440,000 | 651.8 | Damanhur
 Beni Suef | بني سويف‎ (bnī swīf) | 10,954 | 3,317,000 | 300.2 | Beni Suef
 Cairo | القاهرة (al-qāhra) | 3,085 | 9,862,000 | 3,177.31‎  | Cairo
 Dakahlia |الدقهلية (al-dqhlya) | 3,538 | 6,711,000 | 1,887.9 | Mansoura
