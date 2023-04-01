@@ -4,13 +4,13 @@
 
 Country | In Native Language |  Population |  Capital
 -- | -- | -- | -- |
-Bahrain | البحرين ( ) || 
-Egypt | مصر ( ) |  |  
-Iran | ایران ( ) |  |  
- Jordan | الأردن
-Kuwait | الكويت 
-Lebanon | لُبْنَان 
-Oman | عُمَان 
+Bahrain | البحرين (al-bḥfīn) || 
+Egypt | مصر (mṣr) |  |  
+Iran | [Per] ایران|  |  
+Jordan | الأردن (al-ʔūrdn)
+Kuwait | الكويت (al-kwīt) 
+Lebanon | لُبْنَان (lbnān)
+Oman | عُمَان
 Palestine | فلسطين
 Qatar | قطر 
 Saudi Arabia | السعودية 
