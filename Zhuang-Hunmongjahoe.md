@@ -1,7 +1,25 @@
-mbwn [天]
+bưn
 
-dieg [地]
+tiẹk
 
-daengngoenz [日]
+dăng ngŏ̀n
 
-ronghndwen [月]
+rõng dưen
+
+dau déy
+
+cin
+
+hạ
+
+cou
+
+dŏng
+
+gyả ngŏ̀n
+
+gyạng hặm
+
+dằng nâư
+
+bạn ặm
