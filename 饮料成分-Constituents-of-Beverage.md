@@ -1,6 +1,24 @@
 # 统一阿萨姆
 
-葡萄糖浆、乳粉、椰子油、乳化剂（酪蛋白酸钠、471、481i）、酸度调节剂（340ii、331iii、452i、500ii）食用香精、抗氧化剂（316、307）
+葡萄糖浆、乳粉、椰子油、乳化剂（酪蛋白酸钠、471、481i）、酸度调节剂（340ii、331iii、452i、500ii）、食用香精、抗氧化剂（316、307）
+
+471：モノ‐及びジグリセリン脂肪酸エステル, Mono- and Di-Glycerides of Fatty Acids
+
+481i：ステアロイル乳酸ナトリウム, Sodium Stearoyl Lactylate
+
+340ii：リン酸二カリウム, Dipotassium Orthophosphate
+
+331iii：クエン酸三ナトリウム, Trisodium Citrate
+
+452i：ポリリン酸ナトリウム, Sodium Polyphosphate 
+
+500ii：炭酸水素ナトリウム, Sodium Hydrogen Carbonate
+
+316：イソアスコルビン酸ナトリウ, Sodium Isoascorbate
+ム
+
+307：α‐トコフェロール, Tocopherol, alpha-
+
 
 # 沙拉酱
 
