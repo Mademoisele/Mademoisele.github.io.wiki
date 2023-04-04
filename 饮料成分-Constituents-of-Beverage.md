@@ -2,21 +2,25 @@
 
 水、红茶茶叶、白砂糖、葡萄糖浆、乳粉、椰子油、乳化剂（酪蛋白酸钠、471、481i）、酸度调节剂（340ii、331iii、452i、500ii）、食用香精、抗氧化剂（316、307）
 
-* 471：モノ‐及びジグリセリン脂肪酸エステル, Mono- and Di-Glycerides of Fatty Acids
+<html>
+<body>
+<!--StartFragment-->
 
-* 481i：ステアロイル乳酸ナトリウム, Sodium Stearoyl Lactylate
+Code | English | Japanese | Chinese | Function | Note
+-- | -- | -- | -- | -- | -- 
+471 | Mono- and Di- Glycerides of Fatty Acids | モノ‐及びジグリセリン脂肪酸エステル |  |  | 
+481i | Sodium Stearoyl | ステアロイル乳酸ナトリウム |  | | 
+340ii | Dipotassium Orthophosphate | リン酸二カリウム | |  | 
+331iii | Trisodium Citrate | クエン酸三ナトリウム | 柠檬酸钠 |  | 
+452i | Sodium Polyphosphate  | ポリリン酸ナトリウム |  | | 
+500ii | Sodium Hydrogen Carbonate | 炭酸水素ナトリウム | |  | 
+316 | Sodium Isoascorbate | イソアスコルビン酸ナトリウム |  | | 
+307 | Tocopherol, alpha-| α‐トコフェロール | |  | 
 
-* 340ii：リン酸二カリウム, Dipotassium Orthophosphate
+<!--EndFragment-->
+</body>
+</html>
 
-* 331iii：クエン酸三ナトリウム, Trisodium Citrate
-
-* 452i：ポリリン酸ナトリウム, Sodium Polyphosphate 
-
-* 500ii：炭酸水素ナトリウム, Sodium Hydrogen Carbonate
-
-* 316：イソアスコルビン酸ナトリウム, Sodium Isoascorbate
-
-* 307：α‐トコフェロール, Tocopherol, alpha-
 
 
 # 沙拉酱
